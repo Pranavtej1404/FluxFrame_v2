@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-secondary-container: #0059c5;
+  --color-on-secondary: #001e4b;
+  --color-on-primary-container: #2a0070;
+  --color-on-error: #490013;
+  --color-outline-variant: #494847;
+  --color-surface-variant: #262626;
+  --color-inverse-surface: #fcf8f8;
+  --color-secondary-fixed: #bfd1ff;
+  --color-on-primary: #37008e;
+  --color-on-tertiary-fixed: #26004a;
+  --color-surface-container-lowest: #000000;
+  --color-on-primary-fixed: #000000;
+  --color-primary-container: #ac8eff;
+  --color-surface-container: #1a1919;
+  --color-outline: #777575;
+  --color-primary: #b89fff;
+  --color-on-surface: #ffffff;
+  --color-secondary-fixed-dim: #aac3ff;
+  --color-background: #0e0e0e;
+  --color-on-secondary-fixed: #003173;
+  --color-error-container: #a70138;
+  --color-primary-fixed: #ac8eff;
+  --color-surface-bright: #2c2c2c;
+  --color-on-secondary-container: #f7f7ff;
+  --color-on-tertiary: #31005d;
+  --color-secondary: #6a9cff;
+  --color-surface-container-highest: #262626;
+  --color-on-primary-fixed-variant: #350088;
+  --color-surface: #0e0e0e;
+  --color-on-secondary-fixed-variant: #004caa;
+  --color-error: #ff6e84;
+  --color-error-dim: #d73357;
+  --color-tertiary-fixed: #cb9cff;
+  --color-surface-dim: #0e0e0e;
+  --color-primary-fixed-dim: #a07dff;
+  --color-on-tertiary-fixed-variant: #540098;
+  --color-tertiary-container: #a45af7;
+  --color-surface-container-high: #201f1f;
+  --color-tertiary: #bd82ff;
+  --color-inverse-on-surface: #565554;
+  --color-tertiary-fixed-dim: #c18aff;
+  --color-inverse-primary: #6d23f9;
+  --color-on-background: #ffffff;
+  --color-surface-tint: #b89fff;
+  --color-primary-dim: #834fff;
+  --color-on-surface-variant: #adaaaa;
+  --color-on-error-container: #ffb2b9;
+  --color-secondary-dim: #006ff0;
+  --color-surface-container-low: #131313;
+  --color-tertiary-dim: #974ce9;
+  --color-on-tertiary-container: #000000;
+
+  --font-headline: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --radius-default: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+}
+
+:root {
+  --background: #0e0e0e;
+  --foreground: #ffffff;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.glass-panel {
+  background: rgba(38, 38, 38, 0.4);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.text-glow {
+  text-shadow: 0 0 30px rgba(184, 159, 255, 0.4);
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 50% 0%, rgba(184, 159, 255, 0.25) 0%, rgba(106, 156, 255, 0.1) 40%, rgba(14, 14, 14, 0) 80%);
+}
